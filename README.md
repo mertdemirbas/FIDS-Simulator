@@ -1,5 +1,7 @@
 # FIDS Simulator
 
+[![Tests](https://github.com/mertdemirbas/FIDS-Simulator/actions/workflows/tests.yml/badge.svg)](https://github.com/mertdemirbas/FIDS-Simulator/actions/workflows/tests.yml)
+
 A standalone browser demonstration of a Flight Information Display System. All flight identifiers, schedules and updates are synthetic. This project is independent of any airport, airline, or commercial FIDS implementation.
 
 ## Run
@@ -16,3 +18,9 @@ Per-character animation integration with SplitFlap, configurable display layouts
 
 ## License
 MIT. Contributions welcome; use synthetic data only.
+
+## Related projects
+
+- [SplitFlap](https://github.com/mertdemirbas/SplitFlap) — Character-level browser animation.
+
+These are independent early-stage projects; the links do not imply implemented integrations.
