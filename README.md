@@ -1,5 +1,7 @@
 # FIDS Simulator
 
+**[Live demo](https://mertdemirbas.github.io/FIDS-Simulator/)**
+
 [![Tests](https://github.com/mertdemirbas/FIDS-Simulator/actions/workflows/tests.yml/badge.svg)](https://github.com/mertdemirbas/FIDS-Simulator/actions/workflows/tests.yml)
 
 A standalone browser demonstration of a Flight Information Display System. All flight identifiers, schedules and updates are synthetic. This project is independent of any airport, airline, or commercial FIDS implementation.
